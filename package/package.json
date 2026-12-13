@@ -1,0 +1,12 @@
+{
+  "name": "vercel-ai-suprsonic",
+  "version": "0.1.0",
+  "description": "Full 11-tool Suprsonic integration for Vercel AI SDK (search, Google Maps, scrape, research, company enrich, email find/verify, site intel, screenshot, transcribe, TTS, AI image gen).",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "peerDependencies": {
+    "ai": ">=4.0.0",
+    "zod": ">=3.22.0"
+  }
+}
