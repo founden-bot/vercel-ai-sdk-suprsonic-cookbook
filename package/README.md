@@ -5,7 +5,7 @@ Drop-in TypeScript `createSuprsonicTools()` module exposing all 11 Suprsonic cap
 ## Suprsonic API Key & Prepaid Stripe Credit Packs
 
 Start with **25 free credits (no card required)** at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=github&utm_medium=vercel_ai&utm_campaign=integration).
-Failed calls bill **$0**, and prepaid one-time Stripe credit packs **never expire** (automatic invoice PDF included):
+Failed calls bill **$0**, and prepaid one-time Stripe credit packs are **valid for 12 months** (automatic invoice PDF included):
 
 - [**Pro Pack ($99)** -- 9,000 credits (+10% bonus)](https://suprsonic.ai/get-api-key?buy_pack=pro_99&utm_source=github&utm_medium=vercel_ai&utm_campaign=integration)
 - [**Growth Pack ($250)** -- 23,000 credits (+15% bonus)](https://suprsonic.ai/get-api-key?buy_pack=volume_250&utm_source=github&utm_medium=vercel_ai&utm_campaign=integration)
